@@ -4,7 +4,7 @@ Welcome to my **10 Weeks of AI** learning journey!
 
 This repository documents my progress as I explore **Artificial Intelligence, Large Language Models (LLMs), prompt engineering, AI APIs, embeddings, and Retrieval-Augmented Generation (RAG)** through hands-on coding and practical experiments.
 
-Each week contains daily projects, notes, and experiments that build progressively on the concepts learned throughout the course.
+Each week contains daily projects, notes, and experiments that progressively build my understanding of AI development.
 
 ---
 
@@ -23,7 +23,7 @@ Each week contains daily projects, notes, and experiments that build progressive
 │   ├── day5/
 │   ├── day6/
 │   ├── ...
-│   └── day9/
+│   └── day10/
 │
 ├── week3/
 │   ├── day11/
@@ -57,7 +57,7 @@ The first week focused on the fundamentals of working with Large Language Models
 
 ## 📖 Week 2 — LLM Application Development
 
-Week 2 focused on building more interactive applications with LLMs and understanding how responses can be generated and handled programmatically.
+Week 2 focused on building applications around LLMs and understanding how AI-generated responses can be handled programmatically.
 
 ### Topics Covered
 
@@ -66,13 +66,16 @@ Week 2 focused on building more interactive applications with LLMs and understan
 * Streaming LLM responses
 * Handling streamed response chunks
 * Incremental response generation
-* Interactive terminal-based AI applications
+* Interactive AI applications
+* Working with model responses programmatically
+
+**Status:** ✅ Completed
 
 ---
 
 ## 📖 Week 3 — Retrieval-Augmented Generation (RAG)
 
-Week 3 introduced the fundamentals of **Retrieval-Augmented Generation**, progressing from simple retrieval to semantic search.
+Week 3 introduces **Retrieval-Augmented Generation**, progressing from simple retrieval to semantic search and context-aware LLM generation.
 
 ### Topics Covered
 
@@ -106,6 +109,8 @@ Day 13
 Semantic Retrieval
 + LLM Generation
 ```
+
+**Status:** 🔄 In Progress
 
 ---
 
@@ -142,23 +147,6 @@ Throughout the course, I am working with technologies and concepts including:
 * Develop practical AI-powered applications
 * Experiment with different AI development techniques
 * Build a strong foundation for advanced AI projects
-
----
-
-## 📈 Learning Progress
-
-| Week    | Focus                       | Status         |
-| ------- | --------------------------- | -------------- |
-| Week 1  | LLM & API Fundamentals      | ✅ Completed    |
-| Week 2  | LLM Application Development | 🔄 In Progress |
-| Week 3  | RAG & Semantic Search       | 🔄 In Progress |
-| Week 4  | —                           | ⏳ Upcoming     |
-| Week 5  | —                           | ⏳ Upcoming     |
-| Week 6  | —                           | ⏳ Upcoming     |
-| Week 7  | —                           | ⏳ Upcoming     |
-| Week 8  | —                           | ⏳ Upcoming     |
-| Week 9  | —                           | ⏳ Upcoming     |
-| Week 10 | —                           | ⏳ Upcoming     |
 
 ---
 
