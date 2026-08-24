@@ -1,0 +1,175 @@
+# Computer Science Knowledge Base
+
+## 1. Operating Systems
+
+An operating system is system software that manages computer hardware and provides services to application programs. It acts as an intermediary between users, applications, and hardware.
+
+The major responsibilities of an operating system include process management, memory management, file system management, device management, security, and resource allocation.
+
+A process is a program that is currently being executed. Process management involves creating, scheduling, synchronizing, and terminating processes.
+
+A thread is the smallest unit of CPU execution within a process. Multiple threads belonging to the same process share resources such as memory and open files, while each thread has its own program counter, registers, and stack.
+
+CPU scheduling determines which ready process should receive CPU time. Common scheduling algorithms include First-Come, First-Served (FCFS), Shortest Job First (SJF), Priority Scheduling, and Round Robin.
+
+Deadlock is a situation where a group of processes becomes permanently blocked because every process is waiting for a resource held by another process in the group. The four necessary conditions for deadlock are mutual exclusion, hold and wait, no preemption, and circular wait.
+
+Virtual memory allows a system to execute programs that require more memory than the available physical RAM. It uses secondary storage as an extension of main memory and commonly relies on techniques such as paging.
+
+---
+
+## 2. Computer Networks
+
+A computer network is a collection of interconnected devices that communicate and exchange data using communication protocols.
+
+The OSI model divides network communication into seven layers: Physical, Data Link, Network, Transport, Session, Presentation, and Application.
+
+The TCP/IP model commonly consists of the Link, Internet, Transport, and Application layers.
+
+An IP address identifies a device on a network. IPv4 addresses use 32 bits, while IPv6 addresses use 128 bits.
+
+TCP is a connection-oriented transport protocol that provides reliable and ordered delivery of data. UDP is connectionless and provides faster communication with less overhead but does not guarantee delivery or ordering.
+
+HTTP is an application-layer protocol used for communication between web clients and servers. HTTPS is HTTP transmitted over a secure TLS connection.
+
+DNS translates human-readable domain names such as example.com into IP addresses that computers can use for communication.
+
+A router forwards packets between different networks, while a switch primarily connects devices within a local network.
+
+---
+
+## 3. Database Management Systems
+
+A Database Management System (DBMS) is software used to create, store, organize, retrieve, and manage data in databases.
+
+A relational database stores data in tables consisting of rows and columns. Examples include PostgreSQL, MySQL, and Oracle Database.
+
+A primary key uniquely identifies each record in a table. A foreign key establishes a relationship between records in different tables.
+
+Normalization is the process of organizing database tables to reduce redundancy and improve data integrity. Common normal forms include First Normal Form, Second Normal Form, and Third Normal Form.
+
+SQL is a language used to interact with relational databases. Common SQL operations include SELECT, INSERT, UPDATE, and DELETE.
+
+A transaction is a sequence of database operations treated as a single logical unit. Database transactions are commonly described using the ACID properties: Atomicity, Consistency, Isolation, and Durability.
+
+An index is a database structure that improves the speed of data retrieval operations. However, indexes require additional storage and can increase the cost of INSERT, UPDATE, and DELETE operations.
+
+---
+
+## 4. Artificial Intelligence
+
+Artificial Intelligence is the field of computer science concerned with creating systems capable of performing tasks that normally require human intelligence.
+
+Machine Learning is a subset of Artificial Intelligence in which systems learn patterns from data instead of being explicitly programmed for every task.
+
+Supervised learning uses labeled training data. Common supervised learning tasks include classification and regression.
+
+Unsupervised learning works with data that does not have predefined labels. Clustering and dimensionality reduction are common unsupervised learning techniques.
+
+Deep Learning is a subset of machine learning that uses neural networks with multiple layers to learn complex patterns from data.
+
+A neural network consists of interconnected computational units called neurons. Neural networks learn by adjusting parameters such as weights and biases during training.
+
+Overfitting occurs when a machine learning model performs very well on training data but poorly on unseen data because it has learned noise or overly specific patterns.
+
+---
+
+## 5. Large Language Models
+
+A Large Language Model (LLM) is a machine learning model trained on large amounts of text to understand and generate natural language.
+
+LLMs are commonly based on the Transformer architecture. Transformers use attention mechanisms to determine which parts of an input sequence are important when processing information.
+
+Tokens are smaller units of text processed by language models. A token can represent a complete word, part of a word, punctuation, or another text fragment depending on the tokenizer.
+
+Prompt engineering is the process of designing instructions and input context to obtain more useful and reliable outputs from an LLM.
+
+Temperature controls the randomness of model generation. Lower temperatures generally produce more deterministic responses, while higher temperatures can produce more varied responses.
+
+Hallucination occurs when an AI model generates information that appears plausible but is unsupported, incorrect, or fabricated.
+
+---
+
+## 6. Retrieval-Augmented Generation
+
+Retrieval-Augmented Generation (RAG) combines information retrieval with language generation.
+
+In a RAG system, documents are first divided into smaller chunks. Each chunk is converted into a numerical representation called an embedding and stored in a vector database.
+
+When a user asks a question, the question is converted into an embedding. The system compares the query embedding with stored document embeddings and retrieves the most relevant chunks.
+
+The retrieved chunks are provided to an LLM as context. The LLM then generates an answer using the retrieved information.
+
+RAG can reduce hallucination by grounding the model's response in external information rather than relying entirely on the model's pretrained knowledge.
+
+A typical RAG pipeline consists of document ingestion, text extraction, chunking, embedding generation, vector storage, query embedding, similarity search, context retrieval, and LLM generation.
+
+---
+
+## 7. Vector Embeddings
+
+An embedding is a numerical representation of data such as text, images, or audio.
+
+Text embeddings represent the semantic meaning of text as vectors in a high-dimensional space.
+
+Semantically similar sentences tend to have embeddings that are closer together than embeddings of unrelated sentences.
+
+Cosine similarity is commonly used to measure the similarity between two embedding vectors. It measures the cosine of the angle between the vectors.
+
+A cosine similarity score closer to 1 generally indicates that two vectors are more similar in direction, while a score closer to 0 generally indicates less similarity.
+
+Vector databases are specialized databases designed to store and search high-dimensional vectors efficiently. They are commonly used in semantic search, recommendation systems, and RAG applications.
+
+---
+
+## 8. Software Engineering
+
+Software engineering is the systematic approach to designing, developing, testing, deploying, and maintaining software systems.
+
+Version control systems track changes to source code and allow multiple developers to collaborate. Git is one of the most widely used distributed version control systems.
+
+A REST API is an interface that allows applications to communicate using HTTP methods such as GET, POST, PUT, PATCH, and DELETE.
+
+Microservices architecture divides an application into independently deployable services that communicate through APIs or messaging systems.
+
+Caching stores frequently accessed data temporarily so that future requests can be served faster.
+
+Asynchronous processing allows a system to perform long-running tasks without blocking the main application flow. Message queues are commonly used to manage asynchronous jobs.
+
+---
+
+## 9. Cybersecurity
+
+Authentication is the process of verifying the identity of a user or system.
+
+Authorization determines what an authenticated user is allowed to access or perform.
+
+Encryption transforms readable data into an encoded form that can only be understood using the appropriate key.
+
+Hashing converts data into a fixed-length value using a one-way mathematical function. Passwords should generally be stored using secure password hashing algorithms rather than plain text.
+
+SQL injection is a security vulnerability in which an attacker manipulates database queries through malicious input. Parameterized queries and prepared statements help prevent SQL injection.
+
+Cross-Site Scripting (XSS) occurs when malicious scripts are injected into web pages viewed by other users. Proper input handling and output encoding help mitigate XSS.
+
+---
+
+## 10. Data Structures and Algorithms
+
+A data structure is a method of organizing data so that it can be accessed and modified efficiently.
+
+Arrays store elements in contiguous memory locations and provide efficient indexed access.
+
+Linked lists consist of nodes where each node contains data and a reference to another node.
+
+A stack follows the Last-In, First-Out (LIFO) principle. Common operations include push and pop.
+
+A queue follows the First-In, First-Out (FIFO) principle. Common operations include enqueue and dequeue.
+
+A hash table stores key-value pairs and can provide average constant-time lookup under suitable conditions.
+
+Binary search works on sorted data and repeatedly divides the search space in half. Its time complexity is O(log n).
+
+Merge sort and heap sort have O(n log n) time complexity in their typical implementations.
+
+Dynamic programming solves problems by breaking them into overlapping subproblems and storing previously computed results to avoid repeated work.
