@@ -2,9 +2,9 @@
 
 Welcome to my **10 Weeks of AI** learning journey!
 
-This repository documents my progress as I explore **Artificial Intelligence, Large Language Models (LLMs), prompt engineering, AI APIs, embeddings, and Retrieval-Augmented Generation (RAG)** through hands-on coding and practical experiments.
+This repository documents my progress as I explore **Artificial Intelligence, Large Language Models (LLMs), prompt engineering, AI APIs, embeddings, vector databases, and Retrieval-Augmented Generation (RAG)** through hands-on coding and practical experiments.
 
-Each week contains daily projects, notes, and experiments that progressively build my understanding of AI development.
+Each week contains daily projects, notes, and experiments that progressively build my understanding of modern AI development.
 
 ---
 
@@ -28,7 +28,8 @@ Each week contains daily projects, notes, and experiments that progressively bui
 ├── week3/
 │   ├── day11/
 │   ├── day12/
-│   └── day13/
+│   ├── day13/
+│   └── day14/
 │
 ├── ...
 └── week10/
@@ -75,7 +76,7 @@ Week 2 focused on building applications around LLMs and understanding how AI-gen
 
 ## 📖 Week 3 — Retrieval-Augmented Generation (RAG)
 
-Week 3 introduces **Retrieval-Augmented Generation**, progressing from simple retrieval to semantic search and context-aware LLM generation.
+Week 3 focuses on building RAG systems, starting with basic retrieval and gradually progressing toward semantic search and vector database-powered retrieval.
 
 ### Topics Covered
 
@@ -93,6 +94,10 @@ Week 3 introduces **Retrieval-Augmented Generation**, progressing from simple re
 * Context injection
 * Grounded LLM generation
 * Hallucination prevention
+* Vector databases
+* Qdrant
+* Similarity search
+* Top-K retrieval concepts
 
 ### RAG Progression
 
@@ -108,6 +113,12 @@ Text Embeddings
 Day 13
 Semantic Retrieval
 + LLM Generation
+      ↓
+Day 14
+Qdrant Vector Database
++ Semantic Search
+      ↓
+Production-Style RAG
 ```
 
 **Status:** 🔄 In Progress
@@ -130,6 +141,8 @@ Throughout the course, I am working with technologies and concepts including:
 * Cosine Similarity
 * Retrieval-Augmented Generation
 * Semantic Search
+* Qdrant
+* Vector Databases
 * python-dotenv
 * uv
 * Git & GitHub
@@ -143,6 +156,7 @@ Throughout the course, I am working with technologies and concepts including:
 * Develop effective prompt engineering techniques
 * Generate and validate structured AI outputs
 * Understand embeddings and semantic similarity
+* Learn how vector databases work
 * Build Retrieval-Augmented Generation systems
 * Develop practical AI-powered applications
 * Experiment with different AI development techniques
