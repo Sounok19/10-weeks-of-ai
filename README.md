@@ -2,7 +2,7 @@
 
 Welcome to my **10 Weeks of AI** learning journey!
 
-This repository documents my progress as I explore **Artificial Intelligence, Large Language Models (LLMs), prompt engineering, AI APIs, embeddings, vector databases, and Retrieval-Augmented Generation (RAG)** through hands-on coding and practical experiments.
+This repository documents my progress as I explore **Artificial Intelligence, Large Language Models (LLMs), prompt engineering, AI APIs, embeddings, vector databases, Retrieval-Augmented Generation (RAG), and AI agents** through hands-on coding and practical experiments.
 
 Each week contains daily projects, notes, and experiments that progressively build my understanding of modern AI development.
 
@@ -30,6 +30,11 @@ Each week contains daily projects, notes, and experiments that progressively bui
 │   ├── day12/
 │   ├── day13/
 │   └── day14/
+│
+├── week5/
+│   ├── README.md
+│   └── ai_agent/
+│       └── claude_agent.py
 │
 ├── ...
 └── week10/
@@ -125,12 +130,24 @@ Production-Style RAG
 
 ---
 
+## 📖 Week 5 — AI Agents and Tool Calling
+
+I built a Python command-line agent that can search the web with Tavily and calculate arithmetic expressions. Groq runs `openai/gpt-oss-120b` and chooses which tools to request using `tool_choice="auto"`.
+
+For example, ask **“What is the current price of one bitcoin in USD, and how much would 0.25 BTC cost?”** The agent can look up the price, pass it to the calculator, and use both results in its answer. The terminal shows each iteration so you can check which tools actually ran.
+
+[Week 5 setup and examples](week5/README.md) · [Python source](week5/ai_agent/claude_agent.py)
+
+---
+
 ## 🛠️ Technologies
 
 Throughout the course, I am working with technologies and concepts including:
 
 * Python
 * Groq API
+* Tavily Search API
+* Function calling and agent loops
 * Large Language Models (LLMs)
 * Prompt Engineering
 * Pydantic
