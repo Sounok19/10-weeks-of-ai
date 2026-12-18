@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "category": "leave_policy",
+    "text": "Employees in India receive 24 days of paid leave every year. Unused leave can be carried forward according to company policy."
+  },
+  {
+    "id": 2,
+    "category": "work_policy",
+    "text": "The company follows a hybrid work policy. Employees are required to work from the office three days every week: Tuesday, Wednesday and Thursday."
+  },
+  {
+    "id": 3,
+    "category": "internet_benefit",
+    "text": "Employees working from home receive a monthly internet reimbursement of Rs 2000."
+  },
+  {
+    "id": 4,
+    "category": "promotion_policy",
+    "text": "Employee promotion reviews are conducted twice every year, during March and September."
+  },
+  {
+    "id": 5,
+    "category": "wellness_benefit",
+    "text": "Employees receive a wellness benefit of Rs 3000 every month. This amount can be used for gym memberships or fitness applications."
+  },
+  {
+    "id": 6,
+    "category": "working_hours",
+    "text": "Normal working hours are from 9:30 AM to 6:00 PM from Monday to Friday."
+  },
+  {
+    "id": 7,
+    "category": "health_insurance",
+    "text": "All full-time employees receive company-sponsored health insurance coverage for themselves and eligible dependents."
+  },
+  {
+    "id": 8,
+    "category": "learning",
+    "text": "Employees receive an annual learning and development allowance of Rs 15000 for courses, certifications and technical books."
+  }
+]
