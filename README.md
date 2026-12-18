@@ -31,6 +31,12 @@ Each week contains daily projects, notes, and experiments that progressively bui
 │   ├── day13/
 │   └── day14/
 │
+├── week4/
+│   └── rag_eval/
+│       ├── README.md
+│       ├── knowledge.json
+│       └── rag_evalu.py
+│
 ├── week5/
 │   ├── README.md
 │   └── ai_agent/
@@ -130,6 +136,19 @@ Production-Style RAG
 
 ---
 
+## 📖 Week 4 — Evaluating a RAG Pipeline
+
+Can a model give the right answer even when the retriever brings back irrelevant documents? I tested this using eight sample workplace policies and three questions with reference answers.
+
+For each question, Qdrant retrieves three passages. Groq generates an answer and then scores retrieval and answer quality separately. This makes it easier to see whether a poor result came from missing evidence or from how the model used it.
+
+* **Retrieval** — context precision and context recall
+* **Answer quality** — faithfulness, answer relevancy, and answer correctness
+
+[Week 4 setup and scoring guide](week4/rag_eval/README.md) · [Evaluation script](week4/rag_eval/rag_evalu.py) · [Sample policies](week4/rag_eval/knowledge.json)
+
+---
+
 ## 📖 Week 5 — AI Agents and Tool Calling
 
 I built a Python command-line agent that can search the web with Tavily and calculate arithmetic expressions. Groq runs `openai/gpt-oss-120b` and chooses which tools to request using `tool_choice="auto"`.
@@ -174,7 +193,7 @@ Throughout the course, I am working with technologies and concepts including:
 * Generate and validate structured AI outputs
 * Understand embeddings and semantic similarity
 * Learn how vector databases work
-* Build Retrieval-Augmented Generation systems
+* Build and evaluate Retrieval-Augmented Generation systems
 * Develop practical AI-powered applications
 * Experiment with different AI development techniques
 * Build a strong foundation for advanced AI projects
